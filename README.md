@@ -8,9 +8,7 @@ A curated collection of Machine Learning and Deep Learning projects for internsh
 
 | Project | Description |
 |---|---|
-| [Industrial Defect Detection](./Deep-Learning/Industrial-Defect-Detection/) | Explore deep learning approaches for detecting defects in industrial images. |
 | [ECG Arrhythmia Classification](./Deep-Learning/ECG-Arrhythmia-Classification/) | Develop models for identifying cardiac arrhythmia patterns from ECG data. |
-| [Multi-Class Semantic Segmentation](./Deep-Learning/Multi-Class-Semantic-Segmentation/) | Investigate pixel-level classification for multi-class image segmentation. |
 
 ### Machine Learning
 
@@ -23,15 +21,23 @@ A curated collection of Machine Learning and Deep Learning projects for internsh
 
 | Project | Description |
 |---|---|
-| [Computer Vision](./Computer-Vision/) | Showcase foundational and advanced computer vision experiments and applications. |
+| [Industrial Surface Defect Detection](./Computer-Vision/Industrial-Defect-Detection/) | Explore computer vision approaches for identifying surface defects in industrial images. |
+| [Multi-Class Semantic Segmentation](./Computer-Vision/Multi-Class-Semantic-Segmentation/) | Investigate pixel-level classification for multi-class image segmentation. |
+| [Computer Vision](./Computer-Vision/) | Showcase additional computer vision experiments and applications. |
 
 ## Repository Structure
 
 ```text
 ML-DL-Portfolio/
 ├── Deep-Learning/
+│   └── ECG-Arrhythmia-Classification/
 ├── Machine-Learning/
+│   ├── Workspace-Price-Tier-Prediction/
+│   └── Kaggle-ML-Competitions/
 ├── Computer-Vision/
+│   ├── Industrial-Defect-Detection/
+│   ├── Multi-Class-Semantic-Segmentation/
+│   └── README.md
 └── README.md
 ```
 

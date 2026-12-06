@@ -1,36 +1,12 @@
 # Computer Vision
 
-## Project Overview
+This section contains computer vision projects, including industrial surface defect detection and multi-class semantic segmentation.
 
-[Briefly describe this collection of computer vision projects and areas of interest.] 
+## Projects
 
-## Problem Statement
+- [Industrial Surface Defect Detection](./Industrial-Defect-Detection/)
+- [Multi-Class Semantic Segmentation](./Multi-Class-Semantic-Segmentation/)
 
-[Define the computer vision tasks covered in this section.] 
+## Project Documentation
 
-## Dataset Information
-
-- **Source:** [Add dataset source or official link]
-- **Description:** [Describe images, labels, annotations, and splits]
-- **License and usage:** [Document permissions and attribution]
-
-## Methodology and Preprocessing
-
-[Describe image preparation, augmentation, annotation handling, and split strategy.] 
-
-## Model Architecture and Algorithms
-
-[Describe the architectures or algorithms investigated.] 
-
-## Evaluation Metrics and Results
-
-[Report verified metrics and observations only after running experiments.] 
-
-## Technologies Used
-
-[Add frameworks, libraries, and tools used.] 
-
-## Notebook Links
-
-- [Notebook 1](./) — [Add notebook description]
-- [Notebook 2](./) — [Add notebook description]
+Each project README provides placeholders for the overview, problem statement, dataset, methodology, models, evaluation, technologies, and notebook links. Results will be added only after they are verified.
