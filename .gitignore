@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
+*.egg/
+MANIFEST/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+
+# Type and lint caches
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Logs and temporary/generated files
+*.log
+*.tmp
+*.temp
+*.bak
+logs/
+
+# Data and model artifacts
+*.csv
+*.tsv
+*.jsonl
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+model_checkpoints/
+wandb/
+mlruns/
+
+# Generated reports and media
+outputs/
+output/
+results/
+generated/
+runs/
+plots/
